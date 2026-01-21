@@ -4,6 +4,8 @@ namespace Ashifin\AshPluginStarter;
 
 use Ashifin\AshPluginStarter\Admin\Menu;
 use Ashifin\AshPluginStarter\Admin\Settings;
+use Ashifin\AshPluginStarter\Admin\Assets;
+use Ashifin\AshPluginStarter\Frontend\Assets as FrontendAssets;
 
 class Init
 {
@@ -25,7 +27,9 @@ class Init
     if (is_admin()) {
       new Menu();
       new Settings();
+      new Assets();
     }
+    new FrontendAssets();
 
   }
 

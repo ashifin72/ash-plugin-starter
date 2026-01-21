@@ -23,6 +23,7 @@
 		"gulp-changed": "^5.0.2",
 		"gulp-clean-css": "^4.3.0",
 		"gulp-concat": "^2.6.1",
+		"gulp-dart-sass": "^1.1.0",
 		"gulp-empty": "^0.1.2",
 		"gulp-less": "^5.0.0",
 		"gulp-less-glob": "^1.0.0",
